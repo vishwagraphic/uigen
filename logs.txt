@@ -1,0 +1,20 @@
+   ▲ Next.js 15.3.9 (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.67:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ⚠ Invalid next.config.ts options detected: 
+ ⚠     Unrecognized key(s) in object: 'root' at "turbopack"
+ ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+ ✓ Compiled middleware in 282ms
+Slow filesystem detected. If /Users/viswanathandevarajan/Downloads/uigen/.next is a network drive, consider moving it to a local folder. If you have an antivirus enabled, consider excluding your project directory.
+ ✓ Ready in 1470ms
+ ○ Compiling / ...
+ ✓ Compiled / in 4.4s
+ GET / 200 in 4869ms
+ GET / 200 in 68ms
+ ○ Compiling /api/chat ...
+ ✓ Compiled /api/chat in 682ms
+ POST /api/chat 200 in 19264ms
+ POST /api/chat 200 in 18591ms
